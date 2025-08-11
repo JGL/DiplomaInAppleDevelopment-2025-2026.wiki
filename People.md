@@ -1,0 +1,46 @@
+# Tips on how to edit this page:
+
+[A guide how to use GitHub wikis](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis).
+
+[A guide how to sign up for a free account at GitHub](https://docs.github.com/en/get-started/signing-up-for-github/signing-up-for-a-new-github-account).
+
+[An amazing playlist from Daniel Shiffman: "Git and GitHub for Poets"](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV).
+
+# Teams for Spatial 1 Group Projects:
+
+TBC
+
+# Individuals:
+
+## Joel Gethin Lewis
+
+- aka jgl aka cyber aka Lucky Magician - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+- How to you want people to address you? Joel, he/him
+- How are you feeling today? Excited!
+- What course are you doing at UAL? I'm the Course Leader on the Diploma in Apple Development at the Creative Computing Institute
+- Favourite song at the moment? [Joy Orbison - flight fm](https://joyorbison.ffm.to/flightfm)
+- Favourite book at the moment? [The Dawn of Everything: A New History of Humanity by David Graeber](https://davidgraeber.org/books/the-dawn-of-everything-a-new-history-of-humanity/)
+- Favourite artist at the moment: [Agnes Martin](https://www.tate.org.uk/whats-on/tate-modern/agnes-martin)
+- Favourite thing to do at the moment: Play [Tears of the Kingdom](https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Tears_of_the_Kingdom)
+
+## Xiaowan Yi
+
+- aka [Mad Pupil - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php). (what can i say?)
+- How to you want people to address you? xiaowan (ciao one), she/they
+- How are you feeling today? ☕️💃☕️
+- What course are you doing at UAL? I'm the Associate Lecturer for ML One and Two units on the Diploma in Apple Development at the Creative Computing Institute
+- Favourite song at the moment? Toxic by Britney Spears
+- Favourite book at the moment? Memories, Dreams, Reflections: An Autobiography by Carl Jung
+- Favourite artist at the moment: [Li Li Ren](https://www.liliren.co.uk/)
+- Favourite thing to do at the moment: listening
+
+## Mick Grierson
+
+- aka Drunken Desperado - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php)
+- How to you want people to address you? Mick (He/Him)
+- How are you feeling today? Awesome
+- What course are you doing at UAL? I'm Professor and Research Leader at CCI, and working on the Apple Diploma
+- Favourite song at the moment? TBC
+- Favourite book at the moment? TBC
+- Favourite artist at the moment: TBC
+- Favourite thing to do at the moment: TBC
