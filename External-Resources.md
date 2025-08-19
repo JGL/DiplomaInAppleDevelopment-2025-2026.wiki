@@ -1,13 +1,12 @@
 ### Useful websites
 
-* [An example of how to search GitHub for specific code, in Swift](https://github.com/search?q=CollisionGroup+CollisionComponent+realityview+language%3ASwift+&type=code)
+VisionOS resources:
+
+* [Step into Vision by Joseph Simpson](https://stepinto.vision) <- the most useful collection of examples of how to do different things using the Vision Pro, with complete source code
 * [Sadao Tokuyama has a whole series of useful examples on his GitHub](https://github.com/tokufxug)
-* [visionOS GitHub gist examples by Matt Pfeiffer](https://gist.github.com/Matt54)
+* [visionOS GitHub gist (snippet) examples by Matt Pfeiffer](https://gist.github.com/Matt54)
 * [Make it Spatial from Create with Swift](https://www.createwithswift.com/make-it-spatial/)
-* [Step into Vision by Joseph Simpson](https://stepinto.vision)
-* [Hacking with Swift](https://www.hackingwithswift.com)
 * [visionOS Examples by Ivan Campos](https://github.com/IvanCampos/visionOS-examples)
-* [List of interesting visionOS apps by Phil Traut](https://spatial-apps.com)
 * [Tim Mitra's GitHub of useful visionOS resources](https://github.com/timmitra/visionosresources)
 * [Tom Krikorian's GitHub of awesome visionOS resources](https://github.com/tomkrikorian/awesome-visionOS)
 * [Donovan's Vision Blog - goes through the creation of a Jenga style game](https://vision.rodeo)
@@ -20,40 +19,9 @@
 * [Lots of VisionOS and SwiftUI and MLX articles by Rudrank Riyam](https://www.rudrank.com/tag/visionos/)
 * [John Haney](https://github.com/johnhaney?tab=repositories) has several useful GitHub repositories: [HandGesture is a Swift Package for visionOS giving an API for capturing hand movements in a semantic way without having to code and manage the details of HandAnchors from ARKit](https://github.com/johnhaney/HandGesture), [HandGesture uses another of his projects, ARUnderstanding to make recognising Hand Gestures easy](https://github.com/johnhaney/ARUnderstanding), [a great series of demo apps](https://github.com/johnhaney/ARKitVision) and finally a [TargetPractice](https://github.com/johnhaney/TargetPractice) app.
 * [Gregory Wieber](http://gregorywieber.com) has a great [YouTube channel about making immersive experiences for Vision Pro, using Blender and lots of shader work](https://www.youtube.com/@dreamwieber).
-
-### Apple Textbooks
-
-In the Coding units, we'll begin by working through the official Apple textbook "Develop in Swift Fundamentals", which is part of the [Apple Develop in Swift Curriculum](https://www.apple.com/uk/education/higher-education/app-development/).
-
-* [Download the Develop in Swift Fundamentals for Xcode 13 Student Guide](https://apple.co/developinswiftfundamentals)
-* [Download the Develop in Swift Fundamentals for Xcode 13 Educator aka Teacher Guide](https://apple.co/developinswiftfundamentalstg)
-
-In addition, you should download the projects files for both the Student and Teacher Guides - with the Teacher Guide Keynote files for lectures:
-
-* [Download the Develop in Swift Fundamentals Student Guide project files](https://education-static.apple.com/fundamentals/xcode13/student.zip)
-* [Download the Develop in Swift Fundamentals Teacher Guide project files](https://education-static.apple.com/fundamentals/xcode13/teacher.zip)
-
-Later we will be continuing our work through the [Apple Develop in Swift Curriculum](https://www.apple.com/uk/education/higher-education/app-development/), by working on the final book in the series of three, "Develop in Swift Data Collections"
-
-* [Download the Develop in Swift Data Collections for Xcode 13 Student Guide](https://apple.co/developinswiftdatacollections)
-* [Download the Develop in Swift Data Collections for Xcode 13 Educator aka Teacher Guide](https://apple.co/developinswiftdatacollectionstg)
-
-As before, you should download the projects files for both the Student and Teacher Guides - with the Teacher Guide Keynote files for lectures:
-
-* [Download the Develop in Swift Data Collections Student Guide project files](https://education-static.apple.com/data-collections/xcode13/student.zip)
-* [Download the Develop in Swift Data Collections Teacher Guide project files](https://education-static.apple.com/data-collections/xcode13/teacher.zip)
-
-### Apps for your MacBook or iPhone or iPad
-
-[Xcode](https://developer.apple.com/xcode/). Xcode is the macOS app that allows you to make other apps for all the Apple platforms: macOS, iOS, iPadOS, tvOS and watchOS. This is where you'll be spending most of your time this year!
-
-[Swift Playgrounds is an official Apple app available for macOS and iPadOS that is great for learning Swift and SwiftUI](https://developer.apple.com/swift-playgrounds/).
-
-[The Apple Developer macOS app](https://apps.apple.com/us/app/apple-developer/id640199958) an easy way of downloading tutorials and videos from World Wide Developer Conference (WWDC, Apple's annual developer conference, also known as dubdubs).
-
-[The Apple Developer iOS app](https://apps.apple.com/gb/app/apple-developer/id640199958) - same as above, but for your iPhone. Great for downloading videos from WWDC to watch while you are commuting to college and back (hint hint!).
-
-[SF Symbols](https://developer.apple.com/sf-symbols/) a free macOS app from Apple with thousands of beautiful icons for use in your apps and prototypes and presentations.
+* [List of interesting visionOS apps by Phil Traut](https://spatial-apps.com)
+* [Hacking with Swift](https://www.hackingwithswift.com)
+* [An example of how to search GitHub for specific code, in Swift](https://github.com/search?q=CollisionGroup+CollisionComponent+realityview+language%3ASwift+&type=code)
 
 ### Documentation
 
@@ -79,6 +47,40 @@ A [page of free machine learning models to use with Core ML](https://developer.a
 [The Swift Package index](https://swiftpackageindex.com) is a great resource for finding pre-packaged Swift code libraries - open source code that you can use in your projects from developers outside of Apple itself.
 
 [The Awesome-Swift topic](https://github.com/topics/awesome?l=swift) from GitHub, a list of lists of open source resources for Swift, SwiftUI and other useful Apple development tools and content.
+
+### Apps for your MacBook or iPhone or iPad
+
+[Xcode](https://developer.apple.com/xcode/). Xcode is the macOS app that allows you to make other apps for all the Apple platforms: macOS, iOS, iPadOS, tvOS and watchOS. This is where you'll be spending most of your time this year!
+
+[Swift Playgrounds is an official Apple app available for macOS and iPadOS that is great for learning Swift and SwiftUI](https://developer.apple.com/swift-playgrounds/).
+
+[The Apple Developer macOS app](https://apps.apple.com/us/app/apple-developer/id640199958) an easy way of downloading tutorials and videos from World Wide Developer Conference (WWDC, Apple's annual developer conference, also known as dubdubs).
+
+[The Apple Developer iOS app](https://apps.apple.com/gb/app/apple-developer/id640199958) - same as above, but for your iPhone. Great for downloading videos from WWDC to watch while you are commuting to college and back (hint hint!).
+
+[SF Symbols](https://developer.apple.com/sf-symbols/) a free macOS app from Apple with thousands of beautiful icons for use in your apps and prototypes and presentations.
+
+### Apple Textbooks
+
+In the Coding units, we'll begin by working through the official Apple textbook "Develop in Swift Fundamentals", which is part of the [Apple Develop in Swift Curriculum](https://www.apple.com/uk/education/higher-education/app-development/).
+
+* [Download the Develop in Swift Fundamentals for Xcode 13 Student Guide](https://apple.co/developinswiftfundamentals)
+* [Download the Develop in Swift Fundamentals for Xcode 13 Educator aka Teacher Guide](https://apple.co/developinswiftfundamentalstg)
+
+In addition, you should download the projects files for both the Student and Teacher Guides - with the Teacher Guide Keynote files for lectures:
+
+* [Download the Develop in Swift Fundamentals Student Guide project files](https://education-static.apple.com/fundamentals/xcode13/student.zip)
+* [Download the Develop in Swift Fundamentals Teacher Guide project files](https://education-static.apple.com/fundamentals/xcode13/teacher.zip)
+
+Later we will be continuing our work through the [Apple Develop in Swift Curriculum](https://www.apple.com/uk/education/higher-education/app-development/), by working on the final book in the series of three, "Develop in Swift Data Collections"
+
+* [Download the Develop in Swift Data Collections for Xcode 13 Student Guide](https://apple.co/developinswiftdatacollections)
+* [Download the Develop in Swift Data Collections for Xcode 13 Educator aka Teacher Guide](https://apple.co/developinswiftdatacollectionstg)
+
+As before, you should download the projects files for both the Student and Teacher Guides - with the Teacher Guide Keynote files for lectures:
+
+* [Download the Develop in Swift Data Collections Student Guide project files](https://education-static.apple.com/data-collections/xcode13/student.zip)
+* [Download the Develop in Swift Data Collections Teacher Guide project files](https://education-static.apple.com/data-collections/xcode13/teacher.zip)
 
 ### Design
 
