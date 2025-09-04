@@ -27,6 +27,7 @@ General Swift resources:
 * [An example of how to search GitHub for specific code, in Swift](https://github.com/search?q=CollisionGroup+CollisionComponent+realityview+language%3ASwift+&type=code)
 * The [WWDC index](https://nonstrict.eu/wwdcindex/) has links to just about every WWDC (Apple's World Wide Developer Conference) session, including video links that Apple has unlisted from it's own site
 * [Explore SwiftUI](https://exploreswiftui.com) is a visual library of SwiftUI components - very useful to explore to find new ways of doing things
+* [The iOS Dev Directory is a comprehensive list of blogs & sites covering iOS development. Whether it covers coding, design, marketing or anything in between, if a blog or site is related to iOS development it should be listed here](https://iosdevdirectory.com)
 
 ### Documentation
 
