@@ -20,9 +20,13 @@ VisionOS resources:
 * [John Haney](https://github.com/johnhaney?tab=repositories) has several useful GitHub repositories: [HandGesture is a Swift Package for visionOS giving an API for capturing hand movements in a semantic way without having to code and manage the details of HandAnchors from ARKit](https://github.com/johnhaney/HandGesture), [HandGesture uses another of his projects, ARUnderstanding to make recognising Hand Gestures easy](https://github.com/johnhaney/ARUnderstanding), [a great series of demo apps](https://github.com/johnhaney/ARKitVision) and finally a [TargetPractice](https://github.com/johnhaney/TargetPractice) app.
 * [Gregory Wieber](http://gregorywieber.com) has a great [YouTube channel about making immersive experiences for Vision Pro, using Blender and lots of shader work](https://www.youtube.com/@dreamwieber).
 * [List of interesting visionOS apps by Phil Traut](https://spatial-apps.com)
+
+General Swift resources:
+
 * [Hacking with Swift](https://www.hackingwithswift.com)
 * [An example of how to search GitHub for specific code, in Swift](https://github.com/search?q=CollisionGroup+CollisionComponent+realityview+language%3ASwift+&type=code)
 * The [WWDC index](https://nonstrict.eu/wwdcindex/) has links to just about every WWDC (Apple's World Wide Developer Conference) session, including video links that Apple has unlisted from it's own site
+* [Explore SwiftUI](https://exploreswiftui.com) is a visual library of SwiftUI components - very useful to explore to find new ways of doing things
 
 ### Documentation
 
