@@ -22,6 +22,7 @@ VisionOS resources:
 * [List of interesting visionOS apps by Phil Traut](https://spatial-apps.com)
 * [Hacking with Swift](https://www.hackingwithswift.com)
 * [An example of how to search GitHub for specific code, in Swift](https://github.com/search?q=CollisionGroup+CollisionComponent+realityview+language%3ASwift+&type=code)
+* The [WWDC index](https://nonstrict.eu/wwdcindex/) has links to just about every WWDC (Apple's World Wide Developer Conference) session, including video links that Apple has unlisted from it's own site
 
 ### Documentation
 
