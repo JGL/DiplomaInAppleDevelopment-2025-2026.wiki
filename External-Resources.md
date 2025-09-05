@@ -110,6 +110,10 @@ The [Apple Design Awards](https://developer.apple.com/design/awards/) are given 
 
 A [study guide for learning the basics of ar/vr/mr spatial computing](https://ddiakopoulos.github.io/spatial-computing-fundamentals/) - a great collection of papers on HCI & Theories of Spatial Computing, Best Practices, Behavior (sic), Ethics, Technology, Perception & Psychophysics and Mobile AR by [Dimitri Diakopoulos](http://www.dimitridiakopoulos.com) who is currently working for Apple.
 
+[3blue1brown, or 3b1b for short,](https://www.3blue1brown.com) is primarily a [YouTube channel](https://www.youtube.com/3blue1brown) about discovery and creativity in mathematics, with an emphasis on visualisations. [On this site](https://www.3blue1brown.com), you can find written versions of many of these lessons, often with more interactive elements sprinkled in.
+
+Some lessons cover standard topics people may be searching for, such as [linear algebra](https://www.3blue1brown.com/lessons/vectors), [neural networks](https://www.3blue1brown.com/lessons/neural-networks), [calculus](https://www.3blue1brown.com/lessons/essence-of-calculus), [Fourier transforms](https://www.3blue1brown.com/lessons/fourier-transforms), [quantum computing](https://www.3blue1brown.com/lessons/grover), and many more.
+
 [Apple Official Education pricing](https://www.apple.com/uk-edu/shop/education-pricing) you can get large discounts on Apple hardware and software by taking advantage of their Apple Education pricing program.
 
 [Apple Developer Membership comparison](https://developer.apple.com/support/compare-memberships/) - you can develop apps using Xcode using just your (free) AppleID (the same ID you use for the iOS or macOS App Store or Apple Music or Apple TV) but you can also pay £99 a year to be able to release apps on the various app stores. I'm currently investigating getting discounts on the £99 fee.
