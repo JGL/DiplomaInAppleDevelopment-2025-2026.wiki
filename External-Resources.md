@@ -1,6 +1,6 @@
-### Useful websites
+## Useful websites
 
-Spatial computing in general:
+### Spatial computing in general:
 
 [Michael Naimark](http://www.naimark.net)'s course on VR/AR fundamentals:
 * [Prologue](https://michaelnaimark.medium.com/vr-ar-fundamentals-prologue-b7aa3d119087)
@@ -12,7 +12,7 @@ Spatial computing in general:
 
 A [study guide for learning the basics of ar/vr/mr spatial computing](https://ddiakopoulos.github.io/spatial-computing-fundamentals/) - a great collection of papers on HCI & Theories of Spatial Computing, Best Practices, Behavior (sic), Ethics, Technology, Perception & Psychophysics and Mobile AR by [Dimitri Diakopoulos](http://www.dimitridiakopoulos.com) who is currently working for Apple.
 
-VisionOS/RealityKit/ARKit resources:
+### VisionOS/RealityKit/ARKit resources:
 
 * [Step into Vision by Joseph Simpson](https://stepinto.vision) <- the most useful collection of examples of how to do different things using the Vision Pro, with complete source code
 * [Sadao Tokuyama has a whole series of useful examples on his GitHub](https://github.com/tokufxug)
@@ -33,15 +33,7 @@ VisionOS/RealityKit/ARKit resources:
 * [Gregory Wieber](http://gregorywieber.com) has a great [YouTube channel about making immersive experiences for Vision Pro, using Blender and lots of shader work](https://www.youtube.com/@dreamwieber).
 * [List of interesting visionOS apps by Phil Traut](https://spatial-apps.com)
 
-General Swift resources:
-
-* [Hacking with Swift](https://www.hackingwithswift.com)
-* [An example of how to search GitHub for specific code, in Swift](https://github.com/search?q=CollisionGroup+CollisionComponent+realityview+language%3ASwift+&type=code)
-* The [WWDC index](https://nonstrict.eu/wwdcindex/) has links to just about every WWDC (Apple's World Wide Developer Conference) session, including video links that Apple has unlisted from it's own site
-* [Explore SwiftUI](https://exploreswiftui.com) is a visual library of SwiftUI components - very useful to explore to find new ways of doing things
-* [The iOS Dev Directory is a comprehensive list of blogs & sites covering iOS development. Whether it covers coding, design, marketing or anything in between, if a blog or site is related to iOS development it should be listed here](https://iosdevdirectory.com)
-
-### Documentation
+## Official Apple Documentation
 
 The best place to start is ["A Swift Tour"](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/guidedtour/) from the official [swift.org](https://www.swift.org) site - A great introduction to the programming language that we are going to be using all year, [Swift](https://en.wikipedia.org/wiki/Swift_(programming_language)). [Swift.org](https://www.swift.org) has just had a new [Getting Started](https://www.swift.org/getting-started/) section added that has several tutorials and articles.
 
@@ -62,9 +54,15 @@ A [complete list of all the technologies that Apple support - aka all the differ
 
 A [page of free machine learning models to use with Core ML](https://developer.apple.com/machine-learning/models/). [All the Machine Learning Resources on Apple Developer](https://developer.apple.com/machine-learning/).
 
-[The Swift Package index](https://swiftpackageindex.com) is a great resource for finding pre-packaged Swift code libraries - open source code that you can use in your projects from developers outside of Apple itself.
+## Non-Apple Swift resources:
 
-[The Awesome-Swift topic](https://github.com/topics/awesome?l=swift) from GitHub, a list of lists of open source resources for Swift, SwiftUI and other useful Apple development tools and content.
+* [Hacking with Swift](https://www.hackingwithswift.com)
+* [An example of how to search GitHub for specific code, in Swift](https://github.com/search?q=CollisionGroup+CollisionComponent+realityview+language%3ASwift+&type=code)
+* The [WWDC index](https://nonstrict.eu/wwdcindex/) has links to just about every WWDC (Apple's World Wide Developer Conference) session, including video links that Apple has unlisted from it's own site
+* [Explore SwiftUI](https://exploreswiftui.com) is a visual library of SwiftUI components - very useful to explore to find new ways of doing things
+* [The iOS Dev Directory is a comprehensive list of blogs & sites covering iOS development. Whether it covers coding, design, marketing or anything in between, if a blog or site is related to iOS development it should be listed here](https://iosdevdirectory.com)
+* [The Swift Package index](https://swiftpackageindex.com) is a great resource for finding pre-packaged Swift code libraries - open source code that you can use in your projects from developers outside of Apple itself.
+* [The Awesome-Swift topic](https://github.com/topics/awesome?l=swift) from GitHub, a list of lists of open source resources for Swift, SwiftUI and other useful Apple development tools and content.
 
 ### Apps for your MacBook or iPhone or iPad
 
@@ -78,7 +76,7 @@ A [page of free machine learning models to use with Core ML](https://developer.a
 
 [SF Symbols](https://developer.apple.com/sf-symbols/) a free macOS app from Apple with thousands of beautiful icons for use in your apps and prototypes and presentations.
 
-### Apple Textbooks
+## Apple Textbooks
 
 In the Coding units, we'll begin by working through the official Apple textbook "Develop in Swift Fundamentals", which is part of the [Apple Develop in Swift Curriculum](https://www.apple.com/uk/education/higher-education/app-development/).
 
@@ -100,7 +98,7 @@ As before, you should download the projects files for both the Student and Teach
 * [Download the Develop in Swift Data Collections Student Guide project files](https://education-static.apple.com/data-collections/xcode13/student.zip)
 * [Download the Develop in Swift Data Collections Teacher Guide project files](https://education-static.apple.com/data-collections/xcode13/teacher.zip)
 
-### Design
+## Design
 
 Learning to code is only half the challenge, designing is the other half.
 
@@ -118,7 +116,7 @@ The [Human Interface Guidelines aka HIG](https://developer.apple.com/design/huma
 
 The [Apple Design Awards](https://developer.apple.com/design/awards/) are given every year at WWDC to "honor(sic) excellence in innovation, ingenuity, and technical achievement in app and game design". A great place to visit for app inspiration.
 
-### Miscellaneous
+## Miscellaneous
 
 [3blue1brown, or 3b1b for short,](https://www.3blue1brown.com) is primarily a [YouTube channel](https://www.youtube.com/3blue1brown) about discovery and creativity in mathematics, with an emphasis on visualisations. [On this company website to the YouTube channel](https://www.3blue1brown.com), you can find written versions of many of these lessons, often with more interactive elements sprinkled in. Some lessons cover standard topics people may be searching for, such as:
 * [calculus](https://www.3blue1brown.com/lessons/essence-of-calculus)
@@ -133,7 +131,7 @@ The [Apple Design Awards](https://developer.apple.com/design/awards/) are given 
 
 [Daring Fireball](https://daringfireball.net) - the original and most popular Apple blog.
 
-### Online and offline books
+## Other programming and spatial related resources
 
 - [Code](https://codehiddenlanguage.com): The Hidden Language of Computer Hardware and Software. Written by [Charles Petzold](https://www.charlespetzold.com).
 - [The Pattern on the Stone](https://en.wikipedia.org/wiki/The_Pattern_on_the_Stone): The Simple Ideas that Make Computers Work. Written by [W. Daniel Hillis](https://longnow.org/people/danny0/).
