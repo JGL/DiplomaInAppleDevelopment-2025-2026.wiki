@@ -1,5 +1,3 @@
-## Useful websites
-
 ### Spatial computing in general:
 
 [Michael Naimark](http://www.naimark.net)'s course on VR/AR fundamentals:
