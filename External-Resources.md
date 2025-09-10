@@ -1,6 +1,18 @@
 ### Useful websites
 
-VisionOS resources:
+Spatial computing in general:
+
+[Michael Naimark](http://www.naimark.net)'s course on VR/AR fundamentals:
+* [Prologue](https://michaelnaimark.medium.com/vr-ar-fundamentals-prologue-b7aa3d119087)
+* [Audiovisual Resolution and Fidelity](https://michaelnaimark.medium.com/vr-ar-fundamentals-1-audiovisual-resolution-and-fidelity-88d833e8623a")
+* [Audiovisual Spatiality & Immersion](https://michaelnaimark.medium.com/vr-ar-fundamentals-2-audiovisual-spatiality-immersion-298dc6bd6a0e)
+* [Other Senses (Touch, Smell, Taste, Mind)](https://michaelnaimark.medium.com/vr-ar-fundamentals-3-other-senses-haptic-smell-taste-mind-e6d101d752da)
+* [Input & Interactivity](https://michaelnaimark.medium.com/vr-ar-fundamentals-4-input-interactivity-8d6d066c954e")
+* [Live & Social + Epilogue](https://michaelnaimark.medium.com/vr-ar-fundamentals-5-live-social-epilogue-66545eab6246")
+
+A [study guide for learning the basics of ar/vr/mr spatial computing](https://ddiakopoulos.github.io/spatial-computing-fundamentals/) - a great collection of papers on HCI & Theories of Spatial Computing, Best Practices, Behavior (sic), Ethics, Technology, Perception & Psychophysics and Mobile AR by [Dimitri Diakopoulos](http://www.dimitridiakopoulos.com) who is currently working for Apple.
+
+VisionOS/RealityKit/ARKit resources:
 
 * [Step into Vision by Joseph Simpson](https://stepinto.vision) <- the most useful collection of examples of how to do different things using the Vision Pro, with complete source code
 * [Sadao Tokuyama has a whole series of useful examples on his GitHub](https://github.com/tokufxug)
@@ -108,11 +120,12 @@ The [Apple Design Awards](https://developer.apple.com/design/awards/) are given 
 
 ### Miscellaneous
 
-A [study guide for learning the basics of ar/vr/mr spatial computing](https://ddiakopoulos.github.io/spatial-computing-fundamentals/) - a great collection of papers on HCI & Theories of Spatial Computing, Best Practices, Behavior (sic), Ethics, Technology, Perception & Psychophysics and Mobile AR by [Dimitri Diakopoulos](http://www.dimitridiakopoulos.com) who is currently working for Apple.
-
-[3blue1brown, or 3b1b for short,](https://www.3blue1brown.com) is primarily a [YouTube channel](https://www.youtube.com/3blue1brown) about discovery and creativity in mathematics, with an emphasis on visualisations. [On this site](https://www.3blue1brown.com), you can find written versions of many of these lessons, often with more interactive elements sprinkled in.
-
-Some lessons cover standard topics people may be searching for, such as [linear algebra](https://www.3blue1brown.com/lessons/vectors), [neural networks](https://www.3blue1brown.com/lessons/neural-networks), [calculus](https://www.3blue1brown.com/lessons/essence-of-calculus), [Fourier transforms](https://www.3blue1brown.com/lessons/fourier-transforms), [quantum computing](https://www.3blue1brown.com/lessons/grover), and many more.
+[3blue1brown, or 3b1b for short,](https://www.3blue1brown.com) is primarily a [YouTube channel](https://www.youtube.com/3blue1brown) about discovery and creativity in mathematics, with an emphasis on visualisations. [On this company website to the YouTube channel](https://www.3blue1brown.com), you can find written versions of many of these lessons, often with more interactive elements sprinkled in. Some lessons cover standard topics people may be searching for, such as:
+* [calculus](https://www.3blue1brown.com/lessons/essence-of-calculus)
+* [linear algebra](https://www.3blue1brown.com/lessons/vectors)
+* [Fourier transforms](https://www.3blue1brown.com/lessons/fourier-transforms)
+* [neural networks](https://www.3blue1brown.com/lessons/neural-networks)
+* [quantum computing](https://www.3blue1brown.com/lessons/grover), and many more.
 
 [Apple Official Education pricing](https://www.apple.com/uk-edu/shop/education-pricing) you can get large discounts on Apple hardware and software by taking advantage of their Apple Education pricing program.
 
