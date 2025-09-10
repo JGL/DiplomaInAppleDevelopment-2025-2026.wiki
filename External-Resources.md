@@ -1,6 +1,6 @@
-## Spatial computing:
+## Spatial computing
 
-### General resources:
+### General resources
 
 [Michael Naimark](http://www.naimark.net)'s course on VR/AR fundamentals:
 * [Prologue](https://michaelnaimark.medium.com/vr-ar-fundamentals-prologue-b7aa3d119087)
@@ -12,7 +12,7 @@
 
 A [study guide for learning the basics of ar/vr/mr spatial computing](https://ddiakopoulos.github.io/spatial-computing-fundamentals/) - a great collection of papers on HCI & Theories of Spatial Computing, Best Practices, Behavior (sic), Ethics, Technology, Perception & Psychophysics and Mobile AR by [Dimitri Diakopoulos](http://www.dimitridiakopoulos.com) who is currently working for Apple.
 
-### Specific VisionOS/RealityKit/ARKit resources:
+### Specific VisionOS/RealityKit/ARKit resources
 
 * [Step into Vision by Joseph Simpson](https://stepinto.vision) <- the most useful collection of examples of how to do different things using the Vision Pro, with complete source code
 * [Sadao Tokuyama has a whole series of useful examples on his GitHub](https://github.com/tokufxug)
@@ -33,9 +33,9 @@ A [study guide for learning the basics of ar/vr/mr spatial computing](https://dd
 * [Gregory Wieber](http://gregorywieber.com) has a great [YouTube channel about making immersive experiences for Vision Pro, using Blender and lots of shader work](https://www.youtube.com/@dreamwieber).
 * [List of interesting visionOS apps by Phil Traut](https://spatial-apps.com)
 
-## Swift:
+## Swift
 
-### Official Apple Textbooks:
+### Official Apple Textbooks
 
 In the Coding units, we'll begin by working through the official Apple textbook "Develop in Swift Fundamentals", which is part of the [Apple Develop in Swift Curriculum](https://www.apple.com/uk/education/higher-education/app-development/).
 
@@ -57,7 +57,7 @@ As before, you should download the projects files for both the Student and Teach
 * [Download the Develop in Swift Data Collections Student Guide project files](https://education-static.apple.com/data-collections/xcode13/student.zip)
 * [Download the Develop in Swift Data Collections Teacher Guide project files](https://education-static.apple.com/data-collections/xcode13/teacher.zip)
 
-### Official Apple Documentation:
+### Official Apple Documentation
 
 The best place to start is ["A Swift Tour"](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/guidedtour/) from the official [swift.org](https://www.swift.org) site - A great introduction to the programming language that we are going to be using all year, [Swift](https://en.wikipedia.org/wiki/Swift_(programming_language)). [Swift.org](https://www.swift.org) has just had a new [Getting Started](https://www.swift.org/getting-started/) section added that has several tutorials and articles.
 
@@ -78,7 +78,7 @@ A [complete list of all the technologies that Apple support - aka all the differ
 
 A [page of free machine learning models to use with Core ML](https://developer.apple.com/machine-learning/models/). [All the Machine Learning Resources on Apple Developer](https://developer.apple.com/machine-learning/).
 
-### Non-Apple Swift resources:
+### Non-Apple Swift resources
 
 * [Hacking with Swift](https://www.hackingwithswift.com)
 * [An example of how to search GitHub for specific code, in Swift](https://github.com/search?q=CollisionGroup+CollisionComponent+realityview+language%3ASwift+&type=code)
@@ -88,7 +88,7 @@ A [page of free machine learning models to use with Core ML](https://developer.a
 * [The Swift Package index](https://swiftpackageindex.com) is a great resource for finding pre-packaged Swift code libraries - open source code that you can use in your projects from developers outside of Apple itself.
 * [The Awesome-Swift topic](https://github.com/topics/awesome?l=swift) from GitHub, a list of lists of open source resources for Swift, SwiftUI and other useful Apple development tools and content.
 
-## Essential apps:
+## Essential apps
 
 [Xcode](https://developer.apple.com/xcode/). Xcode is the macOS app that allows you to make other apps for all the Apple platforms: macOS, iOS, iPadOS, tvOS and watchOS. This is where you'll be spending most of your time this year!
 
