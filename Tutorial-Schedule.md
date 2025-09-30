@@ -4,19 +4,19 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 ## Monday 6th October 2025 (week 41 of 52)
 
-1. 1030-1050: TBC
-2. 1100-1120: TBC
-3. 1130-1150: TBC
-4. 1200-1220: TBC
-5. 1230-1250: TBC
+1. 1030-1050: Alexa Mckenzie Hamilton
+2. 1100-1120: Ariana Jansen
+3. 1130-1150: Dajia Ly
+4. 1200-1220: Eshal Sarfraz
+5. 1230-1250: Georgina Edwards-Green
 
 ## Monday 13th October 2025 (week 42 of 52)
 
-1. 1030-1050: TBC
-2. 1100-1120: TBC
-3. 1130-1150: TBC
-4. 1200-1220: TBC
-5. 1230-1250: TBC
+1. 1030-1050: Marina Smith
+2. 1100-1120: Mirna Al-Saadi
+3. 1130-1150: Samantha Amadi
+4. 1200-1220: Summer Corderoy
+5. 1230-1250: Alexa Mckenzie Hamilton
 
 ## Monday 20th October 2025 (week 43 of 52)
 
