@@ -16,7 +16,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 2. 1100-1120: Mirna Al-Saadi
 3. 1130-1150: Samantha Amadi
 4. 1200-1220: Summer Corderoy
-5. 1230-1250: Alexa Mckenzie Hamilton
+5. 1230-1250: Drew Wilson-Onyiriuka (TBC)
 
 ## Monday 20th October 2025 (week 43 of 52)
 
