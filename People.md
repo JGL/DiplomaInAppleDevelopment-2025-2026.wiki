@@ -9,20 +9,20 @@
 # Teams for Spatial 1 Group Projects:
 
 Team TBC1
-Alexa Mckenzie Hamilton
-Ariana Jansen
-Dajia Ly
+1. Alexa Mckenzie Hamilton
+1. Ariana Jansen
+1. Dajia Ly
 
 Team TBC2
-Eshal Sarfraz
-Georgina Edwards-Green
-Marina Smith
+1. Eshal Sarfraz
+1. Georgina Edwards-Green
+1. Marina Smith
 
 Team TBC3
-Mirna Al-Saadi
-Samantha Amadi
-Summer Corderoy
-Drew Wilson-Onyiriuka
+1. Mirna Al-Saadi
+1. Samantha Amadi
+1. Summer Corderoy
+1. Drew Wilson-Onyiriuka
 
 # Individuals:
 
