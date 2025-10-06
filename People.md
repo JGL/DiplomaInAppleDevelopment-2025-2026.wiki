@@ -167,7 +167,7 @@ Team TBC3
 - How to you want people to address you? Mick (He/Him)
 - How are you feeling today? Awesome
 - What course are you doing at UAL? I'm Professor and Research Leader at CCI, and working on the Apple Diploma
-- Favourite song at the moment? TBC
-- Favourite book at the moment? TBC
-- Favourite artist at the moment: TBC
-- Favourite thing to do at the moment: TBC
+- Favourite song at the moment? Screenshot by Swans
+- Favourite book at the moment? I don't like favourites
+- Favourite artist at the moment: I don't know if I have one right now.
+- Favourite thing to do at the moment: Play music with humans.
