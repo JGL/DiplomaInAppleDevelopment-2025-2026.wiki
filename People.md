@@ -43,7 +43,7 @@ Team TBC3
 - 🎓 Course: Fine Art at Central Saint Martins
 - 🎧 Favourite song rn: [The Ketchup Song](https://www.youtube.com/watch?v=AMT698ArSfQ)
 - 📚 Favourite book rn: [*Understanding Machine Learning*](https://www.cambridge.org/core/books/understanding-machine-learning/3059695661405D25673058E43C8BE2A6)  
-! me opening Xcode for the first time(https://raw.githubusercontent.com/arianajansen14/PixelGraphing/main/images.jpeg)
+![me opening Xcode for the first time](https://raw.githubusercontent.com/arianajansen14/PixelGraphing/main/images.jpeg)
 - Favourite book at the moment? [Understanding Machine Learning](https://www.cambridge.org/core/books/understanding-machine-learning/3059695661405D25673058E43C8BE2A6)
 - Favourite artist at the moment: [Paul Cézanne](https://en.wikipedia.org/wiki/Paul_Cézanne)
 - Favourite thing to do at the moment: sleep
