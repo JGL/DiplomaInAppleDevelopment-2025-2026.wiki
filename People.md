@@ -45,9 +45,9 @@ Team TBC3
 - 📚 Favourite book rn: [*Understanding Machine Learning*](https://www.cambridge.org/core/books/understanding-machine-learning/3059695661405D25673058E43C8BE2A6)  
 ![me opening Xcode for the first time](https://raw.githubusercontent.com/arianajansen14/PixelGraphing/main/images.jpeg)  
 > me opening Xcode for the first time
-- Favourite artist at the moment: [Paul Cézanne](https://en.wikipedia.org/wiki/Paul_Cézanne)
+- 🫟Favourite artist at the moment: [Paul Cézanne](https://en.wikipedia.org/wiki/Paul_Cézanne)
 > Still figuring out colour centuries later? Relatable. Respect.
-- Favourite thing to do at the moment: sleep
+- 🫶Favourite thing to do at the moment: sleep
 > Essential. Like charging an iPhone — can’t run iOS 17 on 2%.
 
 ## Dajia Ly
