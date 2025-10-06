@@ -45,7 +45,6 @@ Team TBC3
 - 📚 Favourite book rn: [*Understanding Machine Learning*](https://www.cambridge.org/core/books/understanding-machine-learning/3059695661405D25673058E43C8BE2A6)  
 <img src="https://raw.githubusercontent.com/arianajansen14/PixelGraphing/main/Screenshot%202025-10-06%20at%2012.38.13.png" width="300"
 />  
-*me opening Xcode for the first time*
 > me opening Xcode for the first time
 - 🫟Favourite artist at the moment: [Paul Cézanne](https://en.wikipedia.org/wiki/Paul_Cézanne)
 > Still figuring out colour centuries later? Relatable.
