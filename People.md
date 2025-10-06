@@ -15,7 +15,7 @@ Team TBC1
 
 Team TBC2
 1. Eshal Sarfraz
-1. Georgina Edwards-Green
+1. Gina Edwards-Green
 1. Marina Smith
 
 Team TBC3
