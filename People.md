@@ -39,14 +39,14 @@ Team TBC3
 
 ## Ariana Jansen
 
-- aka tbc - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
-- How to you want people to address you? tbc, tbc
-- How are you feeling today? tbc
-- What course are you doing at UAL? tbc
-- Favourite song at the moment? [tbc](tbc.com)
-- Favourite book at the moment? [tbc](tbc.com)
-- Favourite artist at the moment: [tbc](tbc.com)
-- Favourite thing to do at the moment: tbc
+- aka X-pert Menace - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+- How to you want people to address you? Ariana, Ari
+- How are you feeling today? taking it slow, hopeful
+- What course are you doing at UAL? Fine Art at Central Saint Martins
+- Favourite song at the moment? [The Ketchup Song](https://www.youtube.com/watch?v=AMT698ArSfQ)
+- Favourite book at the moment? [Understanding Machine Learning](https://www.cambridge.org/core/books/understanding-machine-learning/3059695661405D25673058E43C8BE2A6)
+- Favourite artist at the moment: [Paul Cézanne](https://en.wikipedia.org/wiki/Paul_Cézanne)
+- Favourite thing to do at the moment: sleep
 
 ## Dajia Ly
 
