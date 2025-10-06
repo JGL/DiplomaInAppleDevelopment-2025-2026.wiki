@@ -4,7 +4,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 ## Monday 6th October 2025 (week 41 of 52)
 
-1. 1030-1050: Georgina Edwards-Green
+1. 1030-1050: Gina Edwards-Green
 2. 1100-1120: Ariana Jansen
 3. 1130-1150: Dajia Ly
 4. 1200-1220: Eshal Sarfraz
@@ -20,7 +20,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 ## Monday 20th October 2025 (week 43 of 52)
 
-1. 1030-1050: Georgina Edwards-Green
+1. 1030-1050: Gina Edwards-Green
 2. 1100-1120: Ariana Jansen
 3. 1130-1150: Dajia Ly
 4. 1200-1220: Eshal Sarfraz
@@ -36,7 +36,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 ## Monday 3rd November 2025 (week 45 of 52)
 
-1. 1030-1050: Georgina Edwards-Green
+1. 1030-1050: Gina Edwards-Green
 2. 1100-1120: Ariana Jansen
 3. 1130-1150: Dajia Ly
 4. 1200-1220: Eshal Sarfraz
@@ -52,7 +52,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 ## Monday 17th November 2025 (week 47 of 52)
 
-1. 1030-1050: Georgina Edwards-Green
+1. 1030-1050: Gina Edwards-Green
 2. 1100-1120: Ariana Jansen
 3. 1130-1150: Dajia Ly
 4. 1200-1220: Eshal Sarfraz
@@ -68,7 +68,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 ## Monday 1st December 2025 (week 49 of 52)
 
-1. 1030-1050: Georgina Edwards-Green
+1. 1030-1050: Gina Edwards-Green
 2. 1100-1120: Ariana Jansen
 3. 1130-1150: Dajia Ly
 4. 1200-1220: Eshal Sarfraz
@@ -86,7 +86,7 @@ End of Autumn term
 
 ## Monday 12th January 2026 (week 3 of 53)
 
-1. 1030-1050: Georgina Edwards-Green
+1. 1030-1050: Gina Edwards-Green
 2. 1100-1120: Ariana Jansen
 3. 1130-1150: Dajia Ly
 4. 1200-1220: Eshal Sarfraz
@@ -102,7 +102,7 @@ End of Autumn term
 
 ## Monday 26th January 2026 (week 5 of 53)
 
-1. 1030-1050: Georgina Edwards-Green
+1. 1030-1050: Gina Edwards-Green
 2. 1100-1120: Ariana Jansen
 3. 1130-1150: Dajia Ly
 4. 1200-1220: Eshal Sarfraz
@@ -118,7 +118,7 @@ End of Autumn term
 
 ## Monday 9th February 2026 (week 7 of 53)
 
-1. 1030-1050: Georgina Edwards-Green
+1. 1030-1050: Gina Edwards-Green
 2. 1100-1120: Ariana Jansen
 3. 1130-1150: Dajia Ly
 4. 1200-1220: Eshal Sarfraz
@@ -134,7 +134,7 @@ End of Autumn term
 
 ## Monday 23rd February 2026 (week 9 of 53)
 
-1. 1030-1050: Georgina Edwards-Green
+1. 1030-1050: Gina Edwards-Green
 2. 1100-1120: Ariana Jansen
 3. 1130-1150: Dajia Ly
 4. 1200-1220: Eshal Sarfraz
@@ -150,7 +150,7 @@ End of Autumn term
 
 ## Monday 9th March 2026 (week 11 of 53)
 
-1. 1030-1050: Georgina Edwards-Green
+1. 1030-1050: Gina Edwards-Green
 2. 1100-1120: Ariana Jansen
 3. 1130-1150: Dajia Ly
 4. 1200-1220: Eshal Sarfraz
@@ -168,7 +168,7 @@ End of Spring term
 
 ## Monday 13th April 2026 (week 16 of 53)
 
-1. 1030-1050: Georgina Edwards-Green
+1. 1030-1050: Gina Edwards-Green
 2. 1100-1120: Ariana Jansen
 3. 1130-1150: Dajia Ly
 4. 1200-1220: Eshal Sarfraz
@@ -184,7 +184,7 @@ End of Spring term
 
 ## Monday 27th April 2026 (week 18 of 53)
 
-1. 1030-1050: Georgina Edwards-Green
+1. 1030-1050: Gina Edwards-Green
 2. 1100-1120: Ariana Jansen
 3. 1130-1150: Dajia Ly
 4. 1200-1220: Eshal Sarfraz
@@ -200,7 +200,7 @@ End of Spring term
 
 ## Monday 18th May 2026 (week 21 of 53)
 
-1. 1030-1050: Georgina Edwards-Green
+1. 1030-1050: Gina Edwards-Green
 2. 1100-1120: Ariana Jansen
 3. 1130-1150: Dajia Ly
 4. 1200-1220: Eshal Sarfraz
@@ -216,7 +216,7 @@ End of Spring term
 
 ## Monday 8th June 2026 (week 24 of 53)
 
-1. 1030-1050: Georgina Edwards-Green
+1. 1030-1050: Gina Edwards-Green
 2. 1100-1120: Ariana Jansen
 3. 1130-1150: Dajia Ly
 4. 1200-1220: Eshal Sarfraz
