@@ -61,14 +61,14 @@ Team TBC3
 
 ## Eshal Sarfraz
 
-- aka tbc - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
-- How to you want people to address you? tbc, tbc
-- How are you feeling today? tbc
-- What course are you doing at UAL? tbc
-- Favourite song at the moment? [tbc](tbc.com)
-- Favourite book at the moment? [tbc](tbc.com)
+- aka Dynamic Knight - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+- How to you want people to address you? Eshal
+- How are you feeling today? good
+- What course are you doing at UAL? User Experience Design at London College of Communication
+- Favourite song at the moment? [Ayatul Kursi](https://en.wikipedia.org/wiki/Throne_Verse)
+- Favourite book at the moment? [The Celestine Prophecy](https://en.wikipedia.org/wiki/The_Celestine_Prophecy)
 - Favourite artist at the moment: [tbc](tbc.com)
-- Favourite thing to do at the moment: tbc
+- Favourite thing to do at the moment: creating things with clay
 
 ## Gina Edwards-Green
 
@@ -76,7 +76,7 @@ Team TBC3
 - How to you want people to address you? Gina
 - How are you feeling today? Good!
 - What course are you doing at UAL? Interior and Spatial Design at Camberwell
-- Favourite song at the moment? [Human Nature](https://www.youtube.com/watch?v=ElN_4vUvTPs)
+- Favourite song at the moment? [Human Nature by Michael Jackson](https://www.youtube.com/watch?v=ElN_4vUvTPs)
 - Favourite book at the moment? [Sunrise on the Reaping](https://en.wikipedia.org/wiki/Sunrise_on_the_Reaping)
 - Favourite artist at the moment: [MoMA](https://www.moma.org)
 - Favourite thing to do at the moment: watching movies on my projector
