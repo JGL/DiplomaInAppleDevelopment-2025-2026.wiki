@@ -66,12 +66,12 @@ Team TBC3
 
 - aka Dynamic Knight - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 - How to you want people to address you? Eshal
-- How are you feeling today? good
+- How are you feeling today? Good
 - What course are you doing at UAL? User Experience Design at London College of Communication
 - Favourite song at the moment? [Ayatul Kursi](https://en.wikipedia.org/wiki/Throne_Verse)
 - Favourite book at the moment? [The Celestine Prophecy](https://en.wikipedia.org/wiki/The_Celestine_Prophecy)
 - Favourite artist at the moment: [tbc](tbc.com)
-- Favourite thing to do at the moment: creating things with clay
+- Favourite thing to do at the moment: Creating things with clay
 
 ## Gina Edwards-Green
 
