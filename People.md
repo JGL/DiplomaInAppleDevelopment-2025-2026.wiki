@@ -37,9 +37,9 @@ Team TBC3
 - Favourite artist at the moment: [tbc](tbc.com)
 - Favourite thing to do at the moment: tbc
 
-## Ariana Jansen
+## Ariana Jansen(aka [X-pert Menace](https://www.mess.be/inickgenwuname.php) 🥷)
 
-- aka X-pert Menace - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+- 👋 Call me: Ari or Ariana
 - How to you want people to address you? Ariana, Ari
 - How are you feeling today? taking it slow, hopeful
 - What course are you doing at UAL? Fine Art at Central Saint Martins
