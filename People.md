@@ -37,12 +37,12 @@ Team TBC3
 - Favourite artist at the moment: [tbc](tbc.com)
 - Favourite thing to do at the moment: tbc
 
-## Ariana Jansen(aka [X-pert Menace](https://www.mess.be/inickgenwuname.php) 🥷)
+## Ariana Jansen (aka [X-pert Menace](https://www.mess.be/inickgenwuname.php) 🥷)
 
 - 👋 Call me: Ari or Ariana
-- How to you want people to address you? Ariana, Ari
-- How are you feeling today? taking it slow, hopeful
-- What course are you doing at UAL? Fine Art at Central Saint Martins
+- 🎓 Course: Fine Art at Central Saint Martins
+- 🎧 Favourite song rn: [The Ketchup Song](https://www.youtube.com/watch?v=AMT698ArSfQ)
+- What course are you doing at UAL? Fine Art at Central Saint Martins![alt](url)
 - Favourite song at the moment? [The Ketchup Song](https://www.youtube.com/watch?v=AMT698ArSfQ)
 - Favourite book at the moment? [Understanding Machine Learning](https://www.cambridge.org/core/books/understanding-machine-learning/3059695661405D25673058E43C8BE2A6)
 - Favourite artist at the moment: [Paul Cézanne](https://en.wikipedia.org/wiki/Paul_Cézanne)
