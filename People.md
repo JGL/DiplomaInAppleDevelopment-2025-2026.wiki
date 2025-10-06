@@ -43,12 +43,12 @@ Team TBC3
 - 🎓 Course: Fine Art at Central Saint Martins
 - 🎧 Favourite song rn: [The Ketchup Song](https://www.youtube.com/watch?v=AMT698ArSfQ)
 - 📚 Favourite book rn: [*Understanding Machine Learning*](https://www.cambridge.org/core/books/understanding-machine-learning/3059695661405D25673058E43C8BE2A6)  
-![me opening Xcode for the first time](https://raw.githubusercontent.com/arianajansen14/PixelGraphing/main/images.jpeg)  
+![me opening Xcode for the first time](https://raw.githubusercontent.com/arianajansen14/PixelGraphing/main/Screenshot%202025-10-06%20at%2012.38.13.png)  
 > me opening Xcode for the first time
 - 🫟Favourite artist at the moment: [Paul Cézanne](https://en.wikipedia.org/wiki/Paul_Cézanne)
-> Still figuring out colour centuries later? Relatable. Respect.
+> Still figuring out colour centuries later? Relatable.
 - 🫶Favourite thing to do at the moment: sleep
-> Essential. Like charging an iPhone — can’t run iOS 17 on 2%.
+> Essential. Like charging an iPhone, can’t run iOS 17 on 2%.
 
 ## Dajia Ly
 
