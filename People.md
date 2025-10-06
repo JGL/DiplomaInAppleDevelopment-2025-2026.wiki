@@ -50,14 +50,14 @@ Team TBC3
 
 ## Dajia Ly
 
-- aka tbc - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
-- How to you want people to address you? tbc, tbc
-- How are you feeling today? tbc
-- What course are you doing at UAL? tbc
-- Favourite song at the moment? [tbc](tbc.com)
-- Favourite book at the moment? [tbc](tbc.com)
-- Favourite artist at the moment: [tbc](tbc.com)
-- Favourite thing to do at the moment: tbc
+- aka Intellectual Destroyer - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+- How to you want people to address you? Dajia
+- How are you feeling today? ok, refreshed
+- What course are you doing at UAL? Interior Spatial Design, Camberwell
+- Favourite song at the moment? [Lady Gaga - Killah](https://www.youtube.com/watch?v=No_avjkyTLo)
+- Favourite book at the moment? [Atomic Habits](https://en.wikipedia.org/wiki/Atomic_Habits)
+- Favourite artist at the moment: [Dara Huang](https://www.instagram.com/dara_huang)
+- Favourite thing to do at the moment: Minecraft
 
 ## Eshal Sarfraz
 
