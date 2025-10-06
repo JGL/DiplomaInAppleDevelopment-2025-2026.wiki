@@ -37,7 +37,7 @@ Team TBC3
 - Favourite artist at the moment: [tbc](tbc.com)
 - Favourite thing to do at the moment: tbc
 
-## Ariana Jansen (aka [X-pert Menace](https://www.mess.be/inickgenwuname.php) 🥷)
+## [Ariana Jansen](https://github.com/arianajansen14)(aka [X-pert Menace](https://www.mess.be/inickgenwuname.php) 🥷)
 
 - 👋 Call me: Ari or Ariana
 - 🎓 Course: Fine Art at Central Saint Martins
