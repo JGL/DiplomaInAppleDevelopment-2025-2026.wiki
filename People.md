@@ -152,14 +152,14 @@ Team TBC3
 
 ## Xiaowan Yi
 
-- aka [Mad Pupil - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php). (what can i say?)
+- aka [Mad Pupil - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php). 
 - How to you want people to address you? xiaowan (ciao one), she/they
 - How are you feeling today? ☕️💃☕️
 - What course are you doing at UAL? I'm the Associate Lecturer for ML One and Two units on the Diploma in Apple Development at the Creative Computing Institute
 - Favourite song at the moment? Toxic by Britney Spears
 - Favourite book at the moment? Memories, Dreams, Reflections: An Autobiography by Carl Jung
 - Favourite artist at the moment: [Li Li Ren](https://www.liliren.co.uk/)
-- Favourite thing to do at the moment: listening
+- Favourite thing to do at the moment: [The King of Fighters](https://store.steampowered.com/app/1498570/THE_KING_OF_FIGHTERS_XV/)
 
 ## Mick Grierson
 
