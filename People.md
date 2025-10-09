@@ -51,11 +51,10 @@ Team TBC3
 - 🫶Favourite thing to do at the moment: sleep
 > Essential. Like charging an iPhone, can’t run iOS 17 on 2%.
 
-## Da Jia Ly AKA (aka [Intellectual Destroyer](https://www.mess.be/inickgenwuname.php) )
+## Da Jia Ly (aka [Intellectual Destroyer](https://www.mess.be/inickgenwuname.php) )
 
-- aka Intellectual Destroyer - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
-- How to you want people to address you? Dajia
-- How are you feeling today? ok, refreshed
+- Hi there! My name is Dajia (pronounced deja ☺️)
+
 - What course are you doing at UAL? Interior Spatial Design, Camberwell
 - Favourite song at the moment? [Lady Gaga - Killah](https://www.youtube.com/watch?v=No_avjkyTLo)
 - Favourite book at the moment? [Atomic Habits](https://en.wikipedia.org/wiki/Atomic_Habits)
