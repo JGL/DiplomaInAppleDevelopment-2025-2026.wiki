@@ -53,13 +53,16 @@ Team TBC3
 
 ## Da Jia Ly (aka [Intellectual Destroyer](https://www.mess.be/inickgenwuname.php) )
 
-- Hi there! My name is Dajia (pronounced deja ☺️)
+Hi there! My name is Dajia (pronounced deja ☺️)
 
-- What course are you doing at UAL? Interior Spatial Design, Camberwell
-- Favourite song at the moment? [Lady Gaga - Killah](https://www.youtube.com/watch?v=No_avjkyTLo)
-- Favourite book at the moment? [Atomic Habits](https://en.wikipedia.org/wiki/Atomic_Habits)
-- Favourite artist at the moment: [Dara Huang](https://www.instagram.com/dara_huang)
-- Favourite thing to do at the moment: Minecraft
+- My course UAL: Interior Spatial Design, Camberwell
+- 🎧Favourite song at the moment🎧: [Lady Gaga - Killah](https://www.youtube.com/watch?v=No_avjkyTLo)
+
+- 📚Favourite book at the moment📚:[Atomic Habits](https://en.wikipedia.org/wiki/Atomic_Habits)
+
+- 🏛️Favourite artist at the moment🏛️: [Dara Huang](https://www.instagram.com/dara_huang)
+
+- Favourite thing to do at the moment: 
 
 ## Eshal Sarfraz
 
