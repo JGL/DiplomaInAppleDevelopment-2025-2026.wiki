@@ -42,7 +42,7 @@ Team TBC3
 - 👋 Call me: Ari or Ariana
 - 🎓 Course: Fine Art at Central Saint Martins
 - 🎧 Favourite song rn: [The Ketchup Song](https://www.youtube.com/watch?v=AMT698ArSfQ)
-- 📚 Favourite book rn: [*Understanding Machine Learning*](https://www.cambridge.org/core/books/understanding-machine-learning/3059695661405D25673058E43C8BE2A6)  
+- 📚 Favourite book rn: [*Understanding Machine Learning*](https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/understanding-machine-learning-theory-algorithms.pdf)  
 <img src="https://raw.githubusercontent.com/arianajansen14/PixelGraphing/main/Screenshot%202025-10-06%20at%2012.38.13.png" width="300"
 />  
 > me opening Xcode for the first time
