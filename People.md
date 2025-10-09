@@ -51,7 +51,7 @@ Team TBC3
 - 🫶Favourite thing to do at the moment: sleep
 > Essential. Like charging an iPhone, can’t run iOS 17 on 2%.
 
-## Dajia Ly
+## Da Jia Ly AKA (aka [Intellectual Destroyer](https://www.mess.be/inickgenwuname.php) )
 
 - aka Intellectual Destroyer - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 - How to you want people to address you? Dajia
