@@ -228,8 +228,8 @@ End of Summer term and Academic year
 
 ## Monday 6th October 2025 (week 41 of 52)
 
-~1. 1030-1050: Gina Edwards-Green~
-~2. 1100-1120: Ariana Jansen~
-~3. 1130-1150: Dajia Ly~
-~4. 1200-1220: Eshal Sarfraz~
-~5. 1230-1250: Alexa Mckenzie Hamilton~
+1. ~1030-1050: Gina Edwards-Green~
+2. ~1100-1120: Ariana Jansen~
+3. ~1130-1150: Dajia Ly~
+4. ~1200-1220: Eshal Sarfraz~
+5. ~1230-1250: Alexa Mckenzie Hamilton~
