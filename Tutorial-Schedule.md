@@ -226,7 +226,7 @@ End of Summer term and Academic year
 
 # Completed:
 
-## Monday 6th October 2025 (week 41 of 52)
+## ~Monday 6th October 2025 (week 41 of 52)~
 
 1. ~1030-1050: Gina Edwards-Green~
 2. ~1100-1120: Ariana Jansen~
