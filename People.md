@@ -124,12 +124,7 @@ Hi there! My name is Dajia (pronounced deja ☺️)
 - aka Lucky Specialist - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 - How to you want people to address you? Summer is good
 - How are you feeling today? Chilllll ! These are my cats, I stole them from Greece 
-
-![IMG_3729 Small](https://github.com/user-attachments/assets/13249cbf-d2d8-4b7c-8cb9-260813df741a)
-
-![cat Small](https://github.com/user-attachments/assets/48927b99-5d11-4f38-94fd-277dae999932)
-
-![IMG_3730 Small](https://github.com/user-attachments/assets/33e40b85-0ad1-4215-86ff-3573b04e51d2)
+![IMG_3729 Small](https://github.com/user-attachments/assets/13249cbf-d2d8-4b7c-8cb9-260813df741a)![cat Small](https://github.com/user-attachments/assets/48927b99-5d11-4f38-94fd-277dae999932)![IMG_3730 Small](https://github.com/user-attachments/assets/33e40b85-0ad1-4215-86ff-3573b04e51d2)
 
 - What course are you doing at UAL? Fashion Management BSc at LCF
 - Favourite song at the moment? [Sadness as a Gift by Adrienne Lenker](https://www.youtube.com/watch?v=GmycsQ30obg)
