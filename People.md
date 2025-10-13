@@ -122,13 +122,13 @@ Hi there! My name is Dajia (pronounced deja ☺️)
 ## Summer Corderoy
 
 - aka tbc - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
-- How to you want people to address you? tbc, tbc
-- How are you feeling today? tbc
-- What course are you doing at UAL? tbc
-- Favourite song at the moment? [tbc](tbc.com)
-- Favourite book at the moment? [tbc](tbc.com)
-- Favourite artist at the moment: [tbc](tbc.com)
-- Favourite thing to do at the moment: tbc
+- How to you want people to address you? Summer is good
+- How are you feeling today? Chilllll
+- What course are you doing at UAL? Fashion Management Bsc at LCF
+- Favourite song at the moment? Sadness as a gift by Adrienne Lenker
+- Favourite book at the moment? 
+- Favourite artist at the moment: I love Unwound or AURORA 
+- Favourite thing to do at the moment: play guitar or 
 
 ## Drew Wilson-Onyiriuka
 
