@@ -88,14 +88,14 @@ Hi there! My name is Dajia (pronounced deja ☺️)
 
 ## Marina Smith
 
-- aka tbc - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
-- How to you want people to address you? tbc, tbc
-- How are you feeling today? tbc
-- What course are you doing at UAL? tbc
-- Favourite song at the moment? [tbc](tbc.com)
-- Favourite book at the moment? [tbc](tbc.com)
+- aka Violent Professional - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+- How to you want people to address you? Marina
+- How are you feeling today? Optimistic
+- What course are you doing at UAL? Fine Art BA at CSM
+- Favourite song at the moment? [Thursday by Morphine](https://www.youtube.com/watch?v=3xz4umNws0s)
+- Favourite book at the moment? [Never Let Me Go Kazuo Ishiguro](https://en.wikipedia.org/wiki/Never_Let_Me_Go_(novel))
 - Favourite artist at the moment: [tbc](tbc.com)
-- Favourite thing to do at the moment: tbc
+- Favourite thing to do at the moment: Yoga!
 
 ## Mirna Al-Saadi
 
