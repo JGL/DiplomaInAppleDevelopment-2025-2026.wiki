@@ -99,14 +99,14 @@ Hi there! My name is Dajia (pronounced deja ☺️)
 
 ## Mirna Al-Saadi
 
-- aka tbc - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
-- How to you want people to address you? tbc, tbc
-- How are you feeling today? tbc
-- What course are you doing at UAL? tbc
-- Favourite song at the moment? [tbc](tbc.com)
-- Favourite book at the moment? [tbc](tbc.com)
-- Favourite artist at the moment: [tbc](tbc.com)
-- Favourite thing to do at the moment: tbc
+- aka Misunderstood Menace - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+- How to you want people to address you? Mirna, she/her
+- How are you feeling today? Excited!
+- What course are you doing at UAL? Product and Industrial Design at CSM
+- Favourite song at the moment? [Last Last by Burna Boy](https://www.youtube.com/watch?v=421w1j87fEM)
+- Favourite book at the moment? [ADHD for Smart Ass Women by Tracy Otsuka](https://tracyotsuka.com/book2)
+- Favourite artist at the moment: [Yinka Ilori](https://yinkailori.com)
+- Favourite thing to do at the moment: collaging!
 
 ## Samantha Amadi
 
