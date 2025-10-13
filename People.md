@@ -110,14 +110,14 @@ Hi there! My name is Dajia (pronounced deja ☺️)
 
 ## Samantha Amadi
 
-- aka tbc - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
-- How to you want people to address you? tbc, tbc
-- How are you feeling today? tbc
-- What course are you doing at UAL? tbc
+- aka Smilin' Ambassador - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+- How to you want people to address you? Samantha
+- How are you feeling today? just fine
+- What course are you doing at UAL? Journalism at LCC
 - Favourite song at the moment? [tbc](tbc.com)
-- Favourite book at the moment? [tbc](tbc.com)
-- Favourite artist at the moment: [tbc](tbc.com)
-- Favourite thing to do at the moment: tbc
+- Favourite book at the moment? [The Yearbook by Holly Bourne](https://en.wikipedia.org/wiki/Holly_Bourne)
+- Favourite artist at the moment: [Imogen Heap](https://en.wikipedia.org/wiki/Imogen_Heap)
+- Favourite thing to do at the moment: daydreaming
 
 ## Summer Corderoy
 
