@@ -132,17 +132,6 @@ Hi there! My name is Dajia (pronounced deja ☺️)
 - Favourite artist at the moment: I love [Unwound](https://en.wikipedia.org/wiki/Unwound) or [AURORA](https://en.wikipedia.org/wiki/Aurora_(singer)) (https://youtu.be/Md4yIaUa7uA?si=w1slMmkC2RnznqvC)
 - Favourite thing to do at the moment: play guitar or googling random things or people watching
 
-## Drew Wilson-Onyiriuka
-
-- aka tbc - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
-- How to you want people to address you? tbc, tbc
-- How are you feeling today? tbc
-- What course are you doing at UAL? tbc
-- Favourite song at the moment? [tbc](tbc.com)
-- Favourite book at the moment? [tbc](tbc.com)
-- Favourite artist at the moment: [tbc](tbc.com)
-- Favourite thing to do at the moment: tbc
-
 ## Joel Gethin Lewis
 
 - aka jgl aka cyber aka Lucky Magician - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
