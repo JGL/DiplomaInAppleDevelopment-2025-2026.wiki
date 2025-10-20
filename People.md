@@ -27,14 +27,14 @@ Team TBC3
 
 ## Alexa Mckenzie Hamilton
 
-- aka tbc - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
-- How to you want people to address you? tbc, tbc
-- How are you feeling today? tbc
-- What course are you doing at UAL? tbc
-- Favourite song at the moment? [tbc](tbc.com)
-- Favourite book at the moment? [tbc](tbc.com)
-- Favourite artist at the moment: [tbc](tbc.com)
-- Favourite thing to do at the moment: tbc
+- aka Smilin' Dominator - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+- How to you want people to address you? Mckenzie
+- How are you feeling today? great
+- What course are you doing at UAL? Fine Art at CSM (4D)
+- Favourite song at the moment? [KAYTRANADA - Freefall ft. Durand Bernarr](https://www.youtube.com/watch?v=-stxePpqjIw)
+- Favourite book at the moment? [The Satsuma Complex by Bob Mortimer](https://en.wikipedia.org/wiki/The_Satsuma_Complex)
+- Favourite artist at the moment: [Tee Max](https://www.teemaxphotography.com)
+- Favourite thing to do at the moment: play [Balatro](https://en.wikipedia.org/wiki/Balatro)!
 
 ## [Ariana Jansen](https://github.com/arianajansen14) (aka [X-pert Menace](https://www.mess.be/inickgenwuname.php) 🥷)
 
