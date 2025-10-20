@@ -75,13 +75,13 @@ Hi there! My name is Dajia (pronounced deja ☺️)
 - Favourite artist at the moment: [tbc](tbc.com)
 - Favourite thing to do at the moment: Creating things with clay
 
-## Gina Edwards-Green
+## Gina Edwards-Green 🧚🏾‍♀️
 
 - aka Zexy Prophet - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
-- How to you want people to address you? Gina (she/her)
-- How are you feeling today? Good!
-- What course are you doing at UAL? Interior and Spatial Design at Camberwell
-- Favourite song at the moment? [Human Nature by Michael Jackson](https://www.youtube.com/watch?v=ElN_4vUvTPs)
+- How to you want people to address you? Gina (she/her) 
+- How are you feeling today? Tired 😴 Somehow it doesn't make a difference if I get 5 hours or 10 hours of sleep..?
+- What course are you doing at UAL? Interior and Spatial Design at Camberwell 
+- Favourite song at the moment? [Human Nature by Michael Jackson](https://www.youtube.com/watch?v=ElN_4vUvTPs). I recently saw MJ: The Musical on Broadway and it was amazing! 🤩
 - Favourite book at the moment? [Sunrise on the Reaping](https://en.wikipedia.org/wiki/Sunrise_on_the_Reaping)
 - Favourite artist at the moment: not too sure at the moment. if anyone has any recs please message me!
 - Favourite thing to do at the moment: sitting in bed and/or watching movies on my projector
