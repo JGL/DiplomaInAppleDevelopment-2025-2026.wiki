@@ -22,7 +22,6 @@ Team TBC3
 1. Mirna Al-Saadi
 1. Samantha Amadi
 1. Summer Corderoy
-1. Drew Wilson-Onyiriuka
 
 # Individuals:
 
