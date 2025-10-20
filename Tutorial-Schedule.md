@@ -16,7 +16,6 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 2. 1100-1120: Mirna Al-Saadi
 3. 1130-1150: Samantha Amadi
 4. 1200-1220: Summer Corderoy
-5. 1230-1250: Drew Wilson-Onyiriuka
 
 ## Monday 3rd November 2025 (week 45 of 52)
 
@@ -32,7 +31,6 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 2. 1100-1120: Mirna Al-Saadi
 3. 1130-1150: Samantha Amadi
 4. 1200-1220: Summer Corderoy
-5. 1230-1250: Drew Wilson-Onyiriuka
 
 ## Monday 17th November 2025 (week 47 of 52)
 
@@ -48,7 +46,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 2. 1100-1120: Mirna Al-Saadi
 3. 1130-1150: Samantha Amadi
 4. 1200-1220: Summer Corderoy
-5. 1230-1250: Drew Wilson-Onyiriuka
+5. 1230-1250: Open
 
 ## Monday 1st December 2025 (week 49 of 52)
 
@@ -64,7 +62,6 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 2. 1100-1120: Mirna Al-Saadi
 3. 1130-1150: Samantha Amadi
 4. 1200-1220: Summer Corderoy
-5. 1230-1250: Drew Wilson-Onyiriuka
 
 End of Autumn term
 
@@ -82,7 +79,6 @@ End of Autumn term
 2. 1100-1120: Mirna Al-Saadi
 3. 1130-1150: Samantha Amadi
 4. 1200-1220: Summer Corderoy
-5. 1230-1250: Drew Wilson-Onyiriuka
 
 ## Monday 26th January 2026 (week 5 of 53)
 
@@ -98,7 +94,6 @@ End of Autumn term
 2. 1100-1120: Mirna Al-Saadi
 3. 1130-1150: Samantha Amadi
 4. 1200-1220: Summer Corderoy
-5. 1230-1250: Drew Wilson-Onyiriuka
 
 ## Monday 9th February 2026 (week 7 of 53)
 
@@ -114,7 +109,6 @@ End of Autumn term
 2. 1100-1120: Mirna Al-Saadi
 3. 1130-1150: Samantha Amadi
 4. 1200-1220: Summer Corderoy
-5. 1230-1250: Drew Wilson-Onyiriuka
 
 ## Monday 23rd February 2026 (week 9 of 53)
 
@@ -130,7 +124,6 @@ End of Autumn term
 2. 1100-1120: Mirna Al-Saadi
 3. 1130-1150: Samantha Amadi
 4. 1200-1220: Summer Corderoy
-5. 1230-1250: Drew Wilson-Onyiriuka
 
 ## Monday 9th March 2026 (week 11 of 53)
 
@@ -146,7 +139,6 @@ End of Autumn term
 2. 1100-1120: Mirna Al-Saadi
 3. 1130-1150: Samantha Amadi
 4. 1200-1220: Summer Corderoy
-5. 1230-1250: Drew Wilson-Onyiriuka
 
 End of Spring term
 
@@ -164,7 +156,6 @@ End of Spring term
 2. 1100-1120: Mirna Al-Saadi
 3. 1130-1150: Samantha Amadi
 4. 1200-1220: Summer Corderoy
-5. 1230-1250: Drew Wilson-Onyiriuka
 
 ## Monday 27th April 2026 (week 18 of 53)
 
@@ -180,7 +171,6 @@ End of Spring term
 2. 1100-1120: Mirna Al-Saadi
 3. 1130-1150: Samantha Amadi
 4. 1200-1220: Summer Corderoy
-5. 1230-1250: Drew Wilson-Onyiriuka
 
 ## Monday 18th May 2026 (week 21 of 53)
 
@@ -196,7 +186,6 @@ End of Spring term
 2. 1100-1120: Mirna Al-Saadi
 3. 1130-1150: Samantha Amadi
 4. 1200-1220: Summer Corderoy
-5. 1230-1250: Drew Wilson-Onyiriuka
 
 ## Monday 8th June 2026 (week 24 of 53)
 
@@ -212,7 +201,6 @@ End of Spring term
 2. 1100-1120: Mirna Al-Saadi
 3. 1130-1150: Samantha Amadi
 4. 1200-1220: Summer Corderoy
-5. 1230-1250: Drew Wilson-Onyiriuka
 
 End of Summer term and Academic year
 
