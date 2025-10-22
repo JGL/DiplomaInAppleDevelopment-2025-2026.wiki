@@ -22,6 +22,7 @@ Team TBC3
 1. Mirna Al-Saadi
 1. Samantha Amadi
 1. Summer Corderoy
+1. Amaal Mohammed
 
 # Individuals:
 
@@ -131,6 +132,17 @@ Hi there! My name is Dajia (pronounced deja ☺️)
 - Favourite book at the moment? [Dawn of the New Everything](https://www.penguin.co.uk/books/431143/dawn-of-the-new-everything-by-jaron-lanier/9781784701536) by [Jaron Lanier](https://www.jaronlanier.com/)
 - Favourite artist at the moment: I love [Unwound](https://en.wikipedia.org/wiki/Unwound) or [AURORA](https://en.wikipedia.org/wiki/Aurora_(singer)) (https://youtu.be/Md4yIaUa7uA?si=w1slMmkC2RnznqvC)
 - Favourite thing to do at the moment: play guitar or googling random things or people watching
+
+## Amaal Mohammed
+
+- aka tbc - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+- How to you want people to address you? tbc
+- How are you feeling today? tbc
+- What course are you doing at UAL? Graphic Media Design at LCC
+- Favourite song at the moment? [tbc](tbc.com)
+- Favourite book at the moment? [tbc](tbc.com)
+- Favourite artist at the moment: [tbc](tbc.com)
+- Favourite thing to do at the moment: tbc
 
 ## Joel Gethin Lewis
 
