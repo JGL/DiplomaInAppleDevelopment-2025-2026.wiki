@@ -13,7 +13,7 @@ Team ARAid
 1. Ariana Jansen
 1. Dajia Ly
 
-Team TBC2
+Team Nesto
 1. Eshal Sarfraz
 1. Gina Edwards-Green
 1. Marina Smith
