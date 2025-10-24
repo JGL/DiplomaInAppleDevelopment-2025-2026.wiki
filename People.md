@@ -8,7 +8,7 @@
 
 # Teams for Spatial 1 Group Projects:
 
-Team TBC1
+Team ARAid
 1. Alexa Mckenzie Hamilton
 1. Ariana Jansen
 1. Dajia Ly
