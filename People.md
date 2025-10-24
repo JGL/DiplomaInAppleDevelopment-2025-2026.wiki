@@ -18,7 +18,7 @@ Team TBC2
 1. Gina Edwards-Green
 1. Marina Smith
 
-Team TBC3
+Team iMoments
 1. Mirna Al-Saadi
 1. Samantha Amadi
 1. Summer Corderoy
