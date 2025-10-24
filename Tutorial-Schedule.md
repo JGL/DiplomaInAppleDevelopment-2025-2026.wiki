@@ -14,7 +14,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 1. 1030-1050: Gina Edwards-Green
 2. 1100-1120: Ariana Jansen
-3. 1130-1150: Dajia Ly
+3. 1130-1150: ~Dajia Ly~ absent, swapped for training
 4. 1200-1220: Eshal Sarfraz
 5. 1230-1250: Alexa Mckenzie Hamilton
 
