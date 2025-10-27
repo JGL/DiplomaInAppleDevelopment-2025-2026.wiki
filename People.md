@@ -135,14 +135,14 @@ Hi there! My name is Dajia (pronounced deja ☺️)
 
 ## Amaal Mohammed
 
-- aka tbc - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
-- How to you want people to address you? tbc
-- How are you feeling today? tbc
+- aka Mad Madman - [via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+- How to you want people to address you? Amaal
+- How are you feeling today? happy
 - What course are you doing at UAL? Graphic Media Design at LCC
-- Favourite song at the moment? [tbc](tbc.com)
-- Favourite book at the moment? [tbc](tbc.com)
-- Favourite artist at the moment: [tbc](tbc.com)
-- Favourite thing to do at the moment: tbc
+- Favourite song at the moment? [Design19 - Stairs](https://www.youtube.com/watch?v=6nVTIHwsRhs)
+- Favourite book at the moment? [If Cats Disappeared From The World by Genki Kawamura](https://www.panmacmillan.com/authors/genki-kawamura/25937)
+- Favourite artist at the moment: [Tetsuya Nomura](https://en.wikipedia.org/wiki/Tetsuya_Nomura)
+- Favourite thing to do at the moment: journal!
 
 ## Joel Gethin Lewis
 
