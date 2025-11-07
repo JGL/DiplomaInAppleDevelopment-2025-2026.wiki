@@ -17,6 +17,7 @@ A [study guide for learning the basics of ar/vr/mr spatial computing](https://dd
 * [Step into Vision by Joseph Simpson](https://stepinto.vision) <- the most useful collection of examples of how to do different things using the Vision Pro, with complete source code
 * [Sadao Tokuyama has a whole series of useful examples on his GitHub](https://github.com/tokufxug)
 * [visionOS GitHub gist (snippet) examples by Matt Pfeiffer](https://gist.github.com/Matt54)
+* [A complete ECS example using RealityKit](https://github.com/belkhadir/RealityKit-ECS-Example)
 * [Make it Spatial from Create with Swift](https://www.createwithswift.com/make-it-spatial/)
 * [visionOS Examples by Ivan Campos](https://github.com/IvanCampos/visionOS-examples)
 * [Tim Mitra's GitHub of useful visionOS resources](https://github.com/timmitra/visionosresources)
