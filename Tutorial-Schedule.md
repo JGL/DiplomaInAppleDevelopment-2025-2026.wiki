@@ -92,13 +92,13 @@ End of Spring term
 4. 1200-1220: Eshal Sarfraz
 5. 1230-1250: Alexa Mckenzie Hamilton
 
-## Monday 20th April 2026 (week 17 of 53)
+## ~Monday 20th April 2026~ RESCHEDULED TO Thursday 23rd April 2026 (week 17 of 53)
 
-1. 1030-1050: Marina Smith
-2. 1100-1120: Mirna Al-Saadi
-3. 1130-1150: Samantha Amadi
-4. 1200-1220: Summer Corderoy
-5. 1230-1250: Amaal Mohammed
+1. 1500-1520: Marina Smith
+2. 1530-1550: Mirna Al-Saadi
+3. 1600-1620: Samantha Amadi
+4. 1630-1650: Summer Corderoy
+5. 1700-1720: Amaal Mohammed
 
 ## Monday 27th April 2026 (week 18 of 53)
 
