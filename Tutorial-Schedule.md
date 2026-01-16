@@ -7,8 +7,8 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 1. 1030-1050: Marina Smith
 2. 1100-1120: Mirna Al-Saadi
 3. 1130-1150: Samantha Amadi
-4. 1200-1220: Summer Corderoy
-5. 1230-1250: Amaal Mohammed
+4. 1400-1420: Summer Corderoy
+5. 1430-1450: Amaal Mohammed
 
 ## Monday 26th January 2026 (week 5 of 53)
 
