@@ -218,7 +218,7 @@ End of Summer term and Academic year
 
 End of Autumn term
 
-## Monday 12th January 2026 (week 3 of 53)
+## ~Monday 12th January 2026 (week 3 of 53)~
 
 1. ~1030-1050: Gina Edwards-Green~
 2. ~1100-1120: Ariana Jansen~
@@ -226,7 +226,7 @@ End of Autumn term
 4. ~1200-1220: Eshal Sarfraz~
 5. ~1230-1250: Alexa Mckenzie Hamilton~
 
-## Monday 19th January 2026 (week 4 of 53)
+## ~Monday 19th January 2026 (week 4 of 53)~
 
 1. ~1030-1050: Marina Smith~
 2. ~1100-1120: Mirna Al-Saadi~
