@@ -8,17 +8,17 @@
 
 # Teams for Spatial 1 Group Projects:
 
-Team ARAid
+Team Revive ~ARAid~
 1. Alexa Mckenzie Hamilton
 1. Ariana Jansen
 1. Dajia Ly
 
-Team Ripple ~Nesto~
+Team CommuniCare ~Ripple~ ~Nesto~
 1. Eshal Sarfraz
 1. Gina Edwards-Green
 1. Marina Smith
 
-Team iMoments
+Team Koi ~iMoments~
 1. Mirna Al-Saadi
 1. Samantha Amadi
 1. Summer Corderoy
