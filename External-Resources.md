@@ -100,7 +100,7 @@ A [page of free machine learning models to use with Core ML](https://developer.a
 
 [Xcode](https://developer.apple.com/xcode/). Xcode is the macOS app that allows you to make other apps for all the Apple platforms: macOS, iOS, iPadOS, tvOS and watchOS. This is where you'll be spending most of your time this year!
 
-[Swift Playgrounds is an official Apple app available for macOS and iPadOS that is great for learning Swift and SwiftUI](https://developer.apple.com/swift-playgrounds/).
+[Swift Playgrounds](https://developer.apple.com/swift-playgrounds/) is an official Apple app available for macOS and iPadOS that is great for learning Swift and SwiftUI.
 
 [The Apple Developer macOS app](https://apps.apple.com/us/app/apple-developer/id640199958) an easy way of downloading tutorials and videos from World Wide Developer Conference (WWDC, Apple's annual developer conference, also known as dubdubs).
 
