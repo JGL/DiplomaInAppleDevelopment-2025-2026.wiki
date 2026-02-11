@@ -121,12 +121,12 @@ The [Apple Design Awards](https://developer.apple.com/design/awards/) are given 
 
 ## Miscellaneous
 
-[3blue1brown, or 3b1b for short,](https://www.3blue1brown.com) is primarily a [YouTube channel](https://www.youtube.com/3blue1brown) about discovery and creativity in mathematics, with an emphasis on visualisations. [On this company website to the YouTube channel](https://www.3blue1brown.com), you can find written versions of many of these lessons, often with more interactive elements sprinkled in. Some lessons cover standard topics people may be searching for, such as:
-* [calculus](https://www.3blue1brown.com/lessons/essence-of-calculus)
-* [linear algebra](https://www.3blue1brown.com/lessons/vectors)
-* [Fourier transforms](https://www.3blue1brown.com/lessons/fourier-transforms)
-* [neural networks](https://www.3blue1brown.com/lessons/neural-networks)
-* [quantum computing](https://www.3blue1brown.com/lessons/grover), and many more.
+[3blue1brown, or 3b1b for short,](https://www.3blue1brown.com) is primarily a [YouTube channel](https://www.youtube.com/3blue1brown) about discovery and creativity in mathematics, with an emphasis on visualisations. [On the accompanying website to the YouTube channel](https://www.3blue1brown.com), you can find written versions of many of these lessons, often with more interactive elements sprinkled in. Some examples of topics:
+* [Calculus](https://www.3blue1brown.com/lessons/essence-of-calculus)
+* [Linear Algebra](https://www.3blue1brown.com/lessons/vectors)
+* [Fourier Transforms](https://www.3blue1brown.com/lessons/fourier-transforms)
+* [Neural Networks](https://www.3blue1brown.com/lessons/neural-networks)
+* [Quantum Computing](https://www.3blue1brown.com/lessons/grover), and many more.
 
 [Apple Official Education pricing](https://www.apple.com/uk-edu/shop/education-pricing) you can get large discounts on Apple hardware and software by taking advantage of their Apple Education pricing program.
 
