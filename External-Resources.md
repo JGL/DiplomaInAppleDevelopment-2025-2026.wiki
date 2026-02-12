@@ -130,6 +130,8 @@ The [Apple Design Awards](https://developer.apple.com/design/awards/) are given 
 
 ## Miscellaneous
 
+[Game design is simple, actually by Raph Koster](https://www.raphkoster.com/2025/11/03/game-design-is-simple-actually/) - an amazing article on game design from start to finish.
+
 [3blue1brown, or 3b1b for short,](https://www.3blue1brown.com) is primarily a [YouTube channel](https://www.youtube.com/3blue1brown) about discovery and creativity in mathematics, with an emphasis on visualisations. [On the accompanying website to the YouTube channel](https://www.3blue1brown.com), you can find written versions of many of these lessons, often with more interactive elements sprinkled in. Some examples of topics:
 * [Calculus](https://www.3blue1brown.com/lessons/essence-of-calculus)
 * [Linear Algebra](https://www.3blue1brown.com/lessons/vectors)
