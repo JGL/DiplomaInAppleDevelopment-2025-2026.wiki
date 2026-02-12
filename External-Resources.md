@@ -15,9 +15,10 @@ A [study guide for learning the basics of ar/vr/mr spatial computing](https://dd
 ### Specific VisionOS/RealityKit/ARKit resources
 
 * [Step into Vision by Joseph Simpson](https://stepinto.vision) <- the most useful collection of examples of how to do different things using the Vision Pro, with complete source code
+* [A great article (with source code) on how to master hand anchors in visionOS](https://medium.com/@langellaluca00/mastering-hand-anchors-in-visionos-building-a-real-time-debugging-rig-ca88be027156) <- if you want to have a prop that tracks your hand, this is how to position it perfectly.
+* [A complete Entity Component System (ECS) example using RealityKit](https://github.com/belkhadir/RealityKit-ECS-Example) <- great place to start to understand how to make custom entities, components and systems
 * [Sadao Tokuyama has a whole series of useful examples on his GitHub](https://github.com/tokufxug)
 * [visionOS GitHub gist (snippet) examples by Matt Pfeiffer](https://gist.github.com/Matt54) <- many useful examples of simple gameplay here, as well as advanced graphics techniques. You'll have to understand how to break the single source file up into multiples - ask Joel for advice in tutorials if you need it
-* [A complete Entity Component System (ECS) example using RealityKit](https://github.com/belkhadir/RealityKit-ECS-Example) <- great place to start to understand how to make custom entities, components and systems
 * [Make it Spatial from Create with Swift](https://www.createwithswift.com/make-it-spatial/)
 * [visionOS Examples by Ivan Campos](https://github.com/IvanCampos/visionOS-examples)
 * [Tim Mitra's GitHub of useful visionOS resources](https://github.com/timmitra/visionosresources)
