@@ -89,6 +89,7 @@ A [page of free machine learning models to use with Core ML](https://developer.a
 ### Non-Apple Swift resources
 
 * [Hacking with Swift](https://www.hackingwithswift.com)
+* [Stanford's CS193p course - "Developing Apps for iOS](https://cs193p.stanford.edu) - a complete course from one of the best computer science colleges in the US.
 * [An example of how to search GitHub for specific code, in Swift](https://github.com/search?q=CollisionGroup+CollisionComponent+realityview+language%3ASwift+&type=code)
 * The [WWDC index](https://nonstrict.eu/wwdcindex/) has links to just about every WWDC (Apple's World Wide Developer Conference) session, including video links that Apple has unlisted from it's own site
 * [Explore SwiftUI](https://exploreswiftui.com) is a visual library of SwiftUI components - very useful to explore to find new ways of doing things
