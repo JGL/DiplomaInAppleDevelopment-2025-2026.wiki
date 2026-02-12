@@ -8,11 +8,11 @@ Please see the [general Creative Computing Institute (CCI) wiki](https://wiki.cc
 
 Please email the [CCI undergraduate admin team if you have any questions about attendance, sickness, enrolment or student experience in general](mailto:cci.ug@arts.ac.uk).
 
-[Here are the People on this course](People).
+[People on this course](People).
 
-[Here is the Tutorial Schedule](Tutorial-Schedule).
+[Tutorial Schedule](Tutorial-Schedule).
 
-[Here is a list of external resources, from software to online articles and books to read](External-Resources).
+[External resources, from software to online articles and books to read](External-Resources).
 
 ## Wiki and GitHub resources
 
