@@ -84,6 +84,7 @@ A [page of free machine learning models to use with Core ML](https://developer.a
 * [Develop in Swift Tutorials](https://developer.apple.com/tutorials/develop-in-swift/) - covers design, SwiftUI, data modelling, app development, machine learning, spatial computing and app distribution.
 * [App Dev Tutorials](https://developer.apple.com/tutorials/app-dev-training) - covers SwiftUI, UIKit, tests, network data and macOS development.
 * [SwiftUI Tutorials](https://developer.apple.com/tutorials/swiftui) - covers SwiftUI, drawing and animation, app design and layout and framework integration - caution, out of date.
+* [Sample Apps Tutorials](https://developer.apple.com/tutorials/Sample-Apps) - covers SwiftUI, connecting to external servers, responding to user input, capturing and displaying photos and getting started with machine learning - caution, out of date.
 * [A complete list of sample code available on developer.apple.com](https://developer.apple.com/documentation/samplecode/)
 
 ### Non-Apple Swift resources
