@@ -137,7 +137,7 @@ The [Apple Design Awards](https://developer.apple.com/design/awards/) are given 
 * [Linear Algebra](https://www.3blue1brown.com/lessons/vectors)
 * [Fourier Transforms](https://www.3blue1brown.com/lessons/fourier-transforms)
 * [Neural Networks](https://www.3blue1brown.com/lessons/neural-networks)
-* [Quantum Computing](https://www.3blue1brown.com/lessons/grover), and many more.
+* [Quantum Computing](https://www.3blue1brown.com/lessons/grover)
 
 [Apple Official Education pricing](https://www.apple.com/uk-edu/shop/education-pricing) you can get large discounts on Apple hardware and software by taking advantage of their Apple Education pricing program.
 
