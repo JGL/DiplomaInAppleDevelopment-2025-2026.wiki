@@ -226,7 +226,7 @@ End of Autumn term
 4. ~1200-1220: Summer Corderoy~
 5. ~1230-1250: Amaal Mohammed~
 
-## Monday 23rd February 2026 (week 9 of 53)
+## ~Monday 23rd February 2026 (week 9 of 53)~
 
 1. ~1030-1050: Gina Edwards-Green~
 2. ~1100-1120: Ariana Jansen~
