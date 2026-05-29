@@ -20,7 +20,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 ## Monday 15th June 2026 (week 25 of 53)
 
-1. 1030-1050: Marina Smith
+1. 1030-1050: OPEN SLOT, FIRST COME, FIRST SERVED
 2. 1100-1120: Mirna Al-Saadi
 3. 1130-1150: Samantha Amadi
 4. 1200-1220: Summer Corderoy
