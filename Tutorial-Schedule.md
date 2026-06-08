@@ -2,14 +2,6 @@ Tutorials are one-to-one meetings between academic staff and students to cover a
 
 Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https://ual-cci.slack.com) and will be 20 minutes long. Please find a detailed schedule below:
 
-## Monday 8th June 2026 (week 24 of 53)
-
-1. 1030-1050: Gina Edwards-Green
-2. 1100-1120: Ariana Jansen
-3. 1130-1150: Dajia Ly
-4. 1200-1220: Eshal Sarfraz
-5. 1230-1250: Alexa Mckenzie Hamilton
-
 ## Monday 15th June 2026 (week 25 of 53)
 
 1. 1030-1050: OPEN SLOT, FIRST COME, FIRST SERVED
@@ -233,3 +225,11 @@ End of Spring term
 3. ~1600-1620: Samantha Amadi~
 4. ~1630-1650: Summer Corderoy~
 5. ~1700-1720: Amaal Mohammed~
+
+## ~Monday 8th June 2026 (week 24 of 53)~
+
+1. ~1030-1050: Gina Edwards-Green~
+2. ~1100-1120: Ariana Jansen~
+3. ~1130-1150: Dajia Ly~
+4. ~1200-1220: Eshal Sarfraz~
+5. ~1230-1250: Alexa Mckenzie Hamilton~
