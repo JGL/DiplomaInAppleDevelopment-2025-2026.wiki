@@ -6,6 +6,18 @@
 
 [An amazing playlist from Daniel Shiffman: "Git and GitHub for Poets"](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV).
 
+# App names for Spatial 2 Solo Projects:
+
+* Alexa Mckenzie Hamilton - Germ Smasher
+* Amaal Mohammed - MyChara!
+* Ariana Jansen - Dave's Chips
+* Dajia Ly - EscapeRoom
+* Eshal Sarfraz - Hana Neko’s Garden
+* Gina Edwards-Green - Poltergeist Panic
+* Mirna Al-Saadi - Batoul
+* Samantha Amadi - Elsewhere
+* Summer Corderoy - SoulStar
+
 # Teams for Spatial 1 Group Projects:
 
 Team Revive ~ARAid~
